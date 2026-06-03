@@ -1,0 +1,23 @@
+﻿# Local data and generated outputs
+/data/*
+!/data/PUT_KAGGLE_CSV_FILES_HERE.txt
+/outputs/
+/outputs_debug/
+/outputs_smoke/
+
+# Local environments and IDE files
+/.venv/
+/.vs/
+/.vscode/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Duplicate nested project copy
+/stellar-class-clean/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

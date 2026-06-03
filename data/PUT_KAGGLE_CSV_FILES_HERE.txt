@@ -1,0 +1,5 @@
+ここにKaggleからダウンロードした以下3ファイルを置いてください。
+
+train.csv
+test.csv
+sample_submission.csv
